@@ -1,0 +1,16 @@
+## Zenodo 6169917 : Wireless mesh (candidat retenu, provisoire)
+- URL source : https://zenodo.org/records/6169917
+- Titre : Dataset for Anomaly Detection in a Production Wireless Mesh Community Network
+- DOI : (à copier depuis la page du dépôt)
+- Date de consultation : (date du jour)
+- Licence : CC BY 4.0 (identifiant Zenodo : cc-by-4.0)
+- Fichier : dataset_meshmon.gz, 39,7 Mo
+- Checksum officiel (Zenodo) : (valeur de $f.checksum)
+- MD5 calculé localement : 3C5F42C9FDA8C715645243C2F525C985
+- Vérification MD5 : (True ou False, après l'étape 1)
+- SHA-256 local : (valeur de l'étape 2)
+- Colonnes et format : (à compléter après inspection)
+- Fréquence d'échantillonnage : (à compléter)
+- Labels d'anomalie : (à compléter)
+- Statut : Retenu (provisoire) pour le Module 2
+- Motif : seul candidat combinant Wi-Fi explicite, anomalies et taille raisonnable
